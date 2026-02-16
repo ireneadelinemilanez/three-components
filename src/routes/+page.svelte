@@ -8,6 +8,9 @@ This is your page!
   import ArticleBody from '$lib/components/ArticleBody.svelte';
   import Image from '$lib/components/Image.svelte';
   import RelatedLinks from '$lib/components/RelatedLinks.svelte';
+  import PDFEmbed from '$lib/components/PDFEmbed.svelte';
+  import YouTubeEmbed from '$lib/components/YouTubeEmbed.svelte';
+  import Note from '$lib/components/Note.svelte';
 
   // Article metadata
   let headline = 'Become a force for good. Join our next class.';
@@ -46,8 +49,13 @@ This is your page!
     credit="Craig Newmark Graduate School of Journalism"
   />
 
+  <Note>
+  This story was updated at 3:00 p.m. to correct the spelling of a name.
+  </Note>
+
   <!-- Article Body: The main story text with proper typography -->
   <ArticleBody>
+
     <p>
       At the Craig Newmark Graduate School of Journalism at the City University of New York, change is in our DNA. That comes of being born in 2006, as the digital revolution was transforming our profession in ways none of us could have imagined.
     </p>
@@ -63,6 +71,11 @@ This is your page!
     <p>
       Our low tuition rates, along with the added backing of private donors, allow candidates for our master’s degrees in journalism and engagement journalism to receive a world-class education at an affordable price. We also offer a unique bilingual master’s in journalism for students fluent in English and Spanish.
     </p>
+
+     <YouTubeEmbed 
+    src="https://www.youtube.com/embed/8W0_D-zFqk4"
+    caption="A look at A.M. Craft in San Jose"
+    size="large" />
 
     <p>
       Our three media centers provide research, training, thought leadership, industry meet-ups, and financial support for quality journalistic work.
@@ -84,6 +97,8 @@ This is your page!
       We invite you to be part of our world.
     </p>
   </ArticleBody>
+
+   <PDFEmbed src="https://indd.adobe.com/embed/8f59327d-4caf-4715-8377-18204f01554a?startpage=1&allowFullscreen=true" caption="The Spear Issue 52" size="large" /> 
 
   <!-- Related Stories: Links to other articles -->
   <RelatedLinks
