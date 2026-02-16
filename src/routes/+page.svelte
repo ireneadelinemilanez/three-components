@@ -50,7 +50,7 @@ This is your page!
   />
 
   <Note>
-  This story was updated at 3:00 p.m. to correct the spelling of a name.
+  This story was updated at 4:00 p.m. to correct the spelling of a name.
   </Note>
 
   <!-- Article Body: The main story text with proper typography -->
